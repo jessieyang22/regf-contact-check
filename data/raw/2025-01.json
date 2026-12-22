@@ -1,0 +1,92 @@
+{
+ "company_response": {
+  "Closed with explanation": 3121,
+  "Closed with monetary relief": 22,
+  "Closed with non-monetary relief": 980,
+  "Untimely response": 12
+ },
+ "issues": {
+  "Attempts to collect debt not owed": {
+   "count": 1786,
+   "sub_issues": {
+    "Debt is not yours": 692,
+    "Debt was already discharged in bankruptcy and is no longer owed": 90,
+    "Debt was paid": 254,
+    "Debt was result of identity theft": 750
+   }
+  },
+  "Communication tactics": {
+   "count": 320,
+   "sub_issues": {
+    "Called before 8am or after 9pm": 19,
+    "Frequent or repeated calls": 181,
+    "Used obscene, profane, or other abusive language": 27,
+    "You told them to stop contacting you, but they keep trying": 93
+   }
+  },
+  "Electronic communications": {
+   "count": 134,
+   "sub_issues": {
+    "Contacted before 8am or after 9pm": 7,
+    "Frequent or repeated messages": 73,
+    "Used obscene, profane, or other abusive language": 9,
+    "You told them to stop contacting you, but they keep trying": 45
+   }
+  },
+  "False statements or representation": {
+   "count": 469,
+   "sub_issues": {
+    "Attempted to collect wrong amount": 418,
+    "Impersonated attorney, law enforcement, or government official": 21,
+    "Indicated you were committing crime by not paying debt": 23,
+    "Told you not to respond to a lawsuit they filed against you": 7
+   }
+  },
+  "Threatened to contact someone or share information improperly": {
+   "count": 105,
+   "sub_issues": {
+    "Contacted you after you asked them to stop": 29,
+    "Contacted you instead of your attorney": 1,
+    "Contacted your employer": 13,
+    "Talked to a third-party about your debt": 62
+   }
+  },
+  "Took or threatened to take negative or legal action": {
+   "count": 521,
+   "sub_issues": {
+    "Collected or attempted to collect exempt funds": 29,
+    "Seized or attempted to seize your property": 21,
+    "Sued you in a state where you do not live or did not sign for the debt": 19,
+    "Sued you without properly notifying you of lawsuit": 121,
+    "Threatened or suggested your credit would be damaged": 192,
+    "Threatened to arrest you or take you to jail if you do not pay": 20,
+    "Threatened to sue you for very old debt": 119
+   }
+  },
+  "Written notification about debt": {
+   "count": 800,
+   "sub_issues": {
+    "Didn't receive enough information to verify debt": 452,
+    "Didn't receive notice of right to dispute": 320,
+    "Notification didn't disclose it was an attempt to collect a debt": 28
+   }
+  }
+ },
+ "month": "2025-01",
+ "source": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/",
+ "submitted_via": {
+  "Phone": 37,
+  "Postal mail": 10,
+  "Referral": 9,
+  "Web": 4079
+ },
+ "subproducts": [
+  "Credit card debt",
+  "Payday loan debt"
+ ],
+ "timely": {
+  "No": 48,
+  "Yes": 4087
+ },
+ "total": 4135
+}

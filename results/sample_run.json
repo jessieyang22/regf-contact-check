@@ -1,0 +1,39 @@
+{
+ "seed": 7,
+ "accounts": 200,
+ "days": 30,
+ "policies": {
+  "naive": {
+   "events": 18112,
+   "outbound_calls": 13200,
+   "right_party_contacts": 1587,
+   "flags": 26364,
+   "flags_by_rule": {
+    "FREQ_7IN7": 11800,
+    "AFTER_TALK": 9769,
+    "TIME_8_TO_9": 3190,
+    "OPTED_OUT": 1148,
+    "AFTER_CEASE": 457,
+    "VALIDATION_LATE": 0,
+    "TEXT_CAP": 0
+   },
+   "accounts_flagged": 200
+  },
+  "scheduled": {
+   "events": 8000,
+   "outbound_calls": 4358,
+   "right_party_contacts": 521,
+   "flags": 0,
+   "flags_by_rule": {
+    "FREQ_7IN7": 0,
+    "AFTER_TALK": 0,
+    "TIME_8_TO_9": 0,
+    "OPTED_OUT": 0,
+    "AFTER_CEASE": 0,
+    "VALIDATION_LATE": 0,
+    "TEXT_CAP": 0
+   },
+   "accounts_flagged": 0
+  }
+ }
+}

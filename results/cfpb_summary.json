@@ -1,0 +1,496 @@
+{
+ "source": "CFPB Consumer Complaint Database public API, product = Debt collection, sub-product in (Credit card debt, Payday loan debt)",
+ "first_month": "2018-01",
+ "last_month": "2026-11",
+ "periods": {
+  "pre_regf_24m": {
+   "from": "2019-12",
+   "to": "2021-11",
+   "months": 24,
+   "complaints": 35038,
+   "controllable": 3648,
+   "controllable_pct": 10.4,
+   "communication_tactics_pct": 7.3,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 1376,
+     "pct": 3.9
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 127,
+     "pct": 0.4
+    },
+    "kept contacting after a stop request": {
+     "count": 876,
+     "pct": 2.5
+    },
+    "no notice of right to dispute": {
+     "count": 1269,
+     "pct": 3.6
+    }
+   },
+   "by_sub_issue": {
+    "Communication tactics / Frequent or repeated calls": 1376,
+    "Written notification about debt / Didn't receive notice of right to dispute": 1269,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 731,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 145,
+    "Communication tactics / Called before 8am or after 9pm": 127
+   },
+   "frequency_from_texts_emails": 0,
+   "frequency_from_texts_emails_pct": 0.0,
+   "closed_with_relief_pct": 14.2
+  },
+  "post_regf_24m": {
+   "from": "2021-12",
+   "to": "2023-11",
+   "months": 24,
+   "complaints": 32137,
+   "controllable": 4628,
+   "controllable_pct": 14.4,
+   "communication_tactics_pct": 9.1,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 1724,
+     "pct": 5.4
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 122,
+     "pct": 0.4
+    },
+    "kept contacting after a stop request": {
+     "count": 968,
+     "pct": 3.0
+    },
+    "no notice of right to dispute": {
+     "count": 1814,
+     "pct": 5.6
+    }
+   },
+   "by_sub_issue": {
+    "Written notification about debt / Didn't receive notice of right to dispute": 1814,
+    "Communication tactics / Frequent or repeated calls": 1657,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 754,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 190,
+    "Communication tactics / Called before 8am or after 9pm": 116,
+    "Electronic communications / Frequent or repeated messages": 67,
+    "Electronic communications / You told them to stop contacting you, but they keep trying": 24,
+    "Electronic communications / Contacted before 8am or after 9pm": 6
+   },
+   "frequency_from_texts_emails": 67,
+   "frequency_from_texts_emails_pct": 3.9,
+   "closed_with_relief_pct": 19.7
+  },
+  "latest_12m": {
+   "from": "2025-12",
+   "to": "2026-11",
+   "months": 12,
+   "complaints": 39354,
+   "controllable": 5920,
+   "controllable_pct": 15.0,
+   "communication_tactics_pct": 7.2,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 2604,
+     "pct": 6.6
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 253,
+     "pct": 0.6
+    },
+    "kept contacting after a stop request": {
+     "count": 1391,
+     "pct": 3.5
+    },
+    "no notice of right to dispute": {
+     "count": 1672,
+     "pct": 4.2
+    }
+   },
+   "by_sub_issue": {
+    "Written notification about debt / Didn't receive notice of right to dispute": 1672,
+    "Communication tactics / Frequent or repeated calls": 1637,
+    "Electronic communications / Frequent or repeated messages": 967,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 815,
+    "Electronic communications / You told them to stop contacting you, but they keep trying": 413,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 163,
+    "Communication tactics / Called before 8am or after 9pm": 148,
+    "Electronic communications / Contacted before 8am or after 9pm": 105
+   },
+   "frequency_from_texts_emails": 967,
+   "frequency_from_texts_emails_pct": 37.1,
+   "closed_with_relief_pct": 24.7
+  }
+ },
+ "yearly": {
+  "2018": {
+   "months": 12,
+   "complaints": 12482,
+   "controllable": 2240,
+   "controllable_pct": 17.9,
+   "communication_tactics_pct": 14.4,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 1094,
+     "pct": 8.8
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 67,
+     "pct": 0.5
+    },
+    "kept contacting after a stop request": {
+     "count": 556,
+     "pct": 4.5
+    },
+    "no notice of right to dispute": {
+     "count": 523,
+     "pct": 4.2
+    }
+   },
+   "by_sub_issue": {
+    "Communication tactics / Frequent or repeated calls": 1094,
+    "Written notification about debt / Didn't receive notice of right to dispute": 523,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 494,
+    "Communication tactics / Called before 8am or after 9pm": 67,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 62
+   },
+   "frequency_from_texts_emails": 0,
+   "frequency_from_texts_emails_pct": 0.0,
+   "closed_with_relief_pct": 19.0
+  },
+  "2019": {
+   "months": 12,
+   "complaints": 12063,
+   "controllable": 2173,
+   "controllable_pct": 18.0,
+   "communication_tactics_pct": 14.4,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 1037,
+     "pct": 8.6
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 97,
+     "pct": 0.8
+    },
+    "kept contacting after a stop request": {
+     "count": 524,
+     "pct": 4.3
+    },
+    "no notice of right to dispute": {
+     "count": 515,
+     "pct": 4.3
+    }
+   },
+   "by_sub_issue": {
+    "Communication tactics / Frequent or repeated calls": 1037,
+    "Written notification about debt / Didn't receive notice of right to dispute": 515,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 452,
+    "Communication tactics / Called before 8am or after 9pm": 97,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 72
+   },
+   "frequency_from_texts_emails": 0,
+   "frequency_from_texts_emails_pct": 0.0,
+   "closed_with_relief_pct": 18.3
+  },
+  "2020": {
+   "months": 12,
+   "complaints": 14788,
+   "controllable": 1738,
+   "controllable_pct": 11.8,
+   "communication_tactics_pct": 8.8,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 706,
+     "pct": 4.8
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 88,
+     "pct": 0.6
+    },
+    "kept contacting after a stop request": {
+     "count": 422,
+     "pct": 2.9
+    },
+    "no notice of right to dispute": {
+     "count": 522,
+     "pct": 3.5
+    }
+   },
+   "by_sub_issue": {
+    "Communication tactics / Frequent or repeated calls": 706,
+    "Written notification about debt / Didn't receive notice of right to dispute": 522,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 361,
+    "Communication tactics / Called before 8am or after 9pm": 88,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 61
+   },
+   "frequency_from_texts_emails": 0,
+   "frequency_from_texts_emails_pct": 0.0,
+   "closed_with_relief_pct": 13.4
+  },
+  "2021": {
+   "months": 12,
+   "complaints": 20766,
+   "controllable": 1878,
+   "controllable_pct": 9.0,
+   "communication_tactics_pct": 5.8,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 648,
+     "pct": 3.1
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 37,
+     "pct": 0.2
+    },
+    "kept contacting after a stop request": {
+     "count": 448,
+     "pct": 2.2
+    },
+    "no notice of right to dispute": {
+     "count": 745,
+     "pct": 3.6
+    }
+   },
+   "by_sub_issue": {
+    "Written notification about debt / Didn't receive notice of right to dispute": 745,
+    "Communication tactics / Frequent or repeated calls": 648,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 367,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 81,
+    "Communication tactics / Called before 8am or after 9pm": 37
+   },
+   "frequency_from_texts_emails": 0,
+   "frequency_from_texts_emails_pct": 0.0,
+   "closed_with_relief_pct": 15.0
+  },
+  "2022": {
+   "months": 12,
+   "complaints": 15341,
+   "controllable": 2343,
+   "controllable_pct": 15.3,
+   "communication_tactics_pct": 9.3,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 745,
+     "pct": 4.9
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 45,
+     "pct": 0.3
+    },
+    "kept contacting after a stop request": {
+     "count": 448,
+     "pct": 2.9
+    },
+    "no notice of right to dispute": {
+     "count": 1105,
+     "pct": 7.2
+    }
+   },
+   "by_sub_issue": {
+    "Written notification about debt / Didn't receive notice of right to dispute": 1105,
+    "Communication tactics / Frequent or repeated calls": 745,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 365,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 83,
+    "Communication tactics / Called before 8am or after 9pm": 45
+   },
+   "frequency_from_texts_emails": 0,
+   "frequency_from_texts_emails_pct": 0.0,
+   "closed_with_relief_pct": 19.1
+  },
+  "2023": {
+   "months": 12,
+   "complaints": 17038,
+   "controllable": 2397,
+   "controllable_pct": 14.1,
+   "communication_tactics_pct": 9.3,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 1033,
+     "pct": 6.1
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 80,
+     "pct": 0.5
+    },
+    "kept contacting after a stop request": {
+     "count": 550,
+     "pct": 3.2
+    },
+    "no notice of right to dispute": {
+     "count": 734,
+     "pct": 4.3
+    }
+   },
+   "by_sub_issue": {
+    "Communication tactics / Frequent or repeated calls": 952,
+    "Written notification about debt / Didn't receive notice of right to dispute": 734,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 409,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 107,
+    "Electronic communications / Frequent or repeated messages": 81,
+    "Communication tactics / Called before 8am or after 9pm": 71,
+    "Electronic communications / You told them to stop contacting you, but they keep trying": 34,
+    "Electronic communications / Contacted before 8am or after 9pm": 9
+   },
+   "frequency_from_texts_emails": 81,
+   "frequency_from_texts_emails_pct": 7.8,
+   "closed_with_relief_pct": 20.8
+  },
+  "2024": {
+   "months": 12,
+   "complaints": 28848,
+   "controllable": 6050,
+   "controllable_pct": 21.0,
+   "communication_tactics_pct": 7.3,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 1604,
+     "pct": 5.6
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 152,
+     "pct": 0.5
+    },
+    "kept contacting after a stop request": {
+     "count": 942,
+     "pct": 3.3
+    },
+    "no notice of right to dispute": {
+     "count": 3352,
+     "pct": 11.6
+    }
+   },
+   "by_sub_issue": {
+    "Written notification about debt / Didn't receive notice of right to dispute": 3352,
+    "Communication tactics / Frequent or repeated calls": 1203,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 614,
+    "Electronic communications / Frequent or repeated messages": 401,
+    "Electronic communications / You told them to stop contacting you, but they keep trying": 204,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 124,
+    "Communication tactics / Called before 8am or after 9pm": 114,
+    "Electronic communications / Contacted before 8am or after 9pm": 38
+   },
+   "frequency_from_texts_emails": 401,
+   "frequency_from_texts_emails_pct": 25.0,
+   "closed_with_relief_pct": 26.9
+  },
+  "2025": {
+   "months": 12,
+   "complaints": 41387,
+   "controllable": 6919,
+   "controllable_pct": 16.7,
+   "communication_tactics_pct": 7.6,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 2608,
+     "pct": 6.3
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 259,
+     "pct": 0.6
+    },
+    "kept contacting after a stop request": {
+     "count": 1468,
+     "pct": 3.5
+    },
+    "no notice of right to dispute": {
+     "count": 2584,
+     "pct": 6.2
+    }
+   },
+   "by_sub_issue": {
+    "Written notification about debt / Didn't receive notice of right to dispute": 2584,
+    "Communication tactics / Frequent or repeated calls": 1809,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 887,
+    "Electronic communications / Frequent or repeated messages": 799,
+    "Electronic communications / You told them to stop contacting you, but they keep trying": 370,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 211,
+    "Communication tactics / Called before 8am or after 9pm": 170,
+    "Electronic communications / Contacted before 8am or after 9pm": 89
+   },
+   "frequency_from_texts_emails": 799,
+   "frequency_from_texts_emails_pct": 30.6,
+   "closed_with_relief_pct": 27.2
+  },
+  "2026": {
+   "months": 11,
+   "complaints": 35877,
+   "controllable": 5380,
+   "controllable_pct": 15.0,
+   "communication_tactics_pct": 7.2,
+   "by_rule": {
+    "too many calls or texts": {
+     "count": 2349,
+     "pct": 6.5
+    },
+    "contact before 8 a.m. or after 9 p.m.": {
+     "count": 228,
+     "pct": 0.6
+    },
+    "kept contacting after a stop request": {
+     "count": 1260,
+     "pct": 3.5
+    },
+    "no notice of right to dispute": {
+     "count": 1543,
+     "pct": 4.3
+    }
+   },
+   "by_sub_issue": {
+    "Written notification about debt / Didn't receive notice of right to dispute": 1543,
+    "Communication tactics / Frequent or repeated calls": 1486,
+    "Electronic communications / Frequent or repeated messages": 863,
+    "Communication tactics / You told them to stop contacting you, but they keep trying": 744,
+    "Electronic communications / You told them to stop contacting you, but they keep trying": 372,
+    "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop": 144,
+    "Communication tactics / Called before 8am or after 9pm": 131,
+    "Electronic communications / Contacted before 8am or after 9pm": 97
+   },
+   "frequency_from_texts_emails": 863,
+   "frequency_from_texts_emails_pct": 36.7,
+   "closed_with_relief_pct": 24.5
+  }
+ },
+ "labels_seen": [
+  "Attempts to collect debt not owed / Debt is not yours",
+  "Attempts to collect debt not owed / Debt was already discharged in bankruptcy and is no longer owed",
+  "Attempts to collect debt not owed / Debt was paid",
+  "Attempts to collect debt not owed / Debt was result of identity theft",
+  "Communication tactics / Called before 8am or after 9pm",
+  "Communication tactics / Frequent or repeated calls",
+  "Communication tactics / Used obscene, profane, or other abusive language",
+  "Communication tactics / You told them to stop contacting you, but they keep trying",
+  "Electronic communications / Contacted before 8am or after 9pm",
+  "Electronic communications / Frequent or repeated messages",
+  "Electronic communications / Used obscene, profane, or other abusive language",
+  "Electronic communications / You told them to stop contacting you, but they keep trying",
+  "False statements or representation / Attempted to collect wrong amount",
+  "False statements or representation / Impersonated attorney, law enforcement, or government official",
+  "False statements or representation / Indicated you were committing crime by not paying debt",
+  "False statements or representation / Told you not to respond to a lawsuit they filed against you",
+  "Threatened to contact someone or share information improperly / Contacted you after you asked them to stop",
+  "Threatened to contact someone or share information improperly / Contacted you instead of your attorney",
+  "Threatened to contact someone or share information improperly / Contacted your employer",
+  "Threatened to contact someone or share information improperly / Talked to a third-party about your debt",
+  "Took or threatened to take negative or legal action / Collected or attempted to collect exempt funds",
+  "Took or threatened to take negative or legal action / Seized or attempted to seize your property",
+  "Took or threatened to take negative or legal action / Sued you in a state where you do not live or did not sign for the debt",
+  "Took or threatened to take negative or legal action / Sued you without properly notifying you of lawsuit",
+  "Took or threatened to take negative or legal action / Threatened or suggested your credit would be damaged",
+  "Took or threatened to take negative or legal action / Threatened to arrest you or take you to jail if you do not pay",
+  "Took or threatened to take negative or legal action / Threatened to sue you for very old debt",
+  "Took or threatened to take negative or legal action / Threatened to turn you in to immigration or deport you",
+  "Written notification about debt / Didn't receive enough information to verify debt",
+  "Written notification about debt / Didn't receive notice of right to dispute",
+  "Written notification about debt / Notification didn't disclose it was an attempt to collect a debt"
+ ],
+ "headline": {
+  "latest_12m_complaints": 39354,
+  "latest_12m_controllable_pct": 15.0,
+  "pre_regf_calls_pct": 3.9,
+  "post_regf_calls_pct": 5.4,
+  "latest_12m_calls_pct": 6.6,
+  "latest_12m_frequency_texts_emails_pct": 37.1,
+  "pre_regf_controllable_pct": 10.4,
+  "post_regf_controllable_pct": 14.4
+ }
+}

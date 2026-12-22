@@ -1,0 +1,83 @@
+{
+ "company_response": {
+  "Closed with explanation": 1336,
+  "Closed with monetary relief": 16,
+  "Closed with non-monetary relief": 234,
+  "In progress": 1,
+  "Untimely response": 13
+ },
+ "issues": {
+  "Attempts to collect debt not owed": {
+   "count": 830,
+   "sub_issues": {
+    "Debt is not yours": 300,
+    "Debt was already discharged in bankruptcy and is no longer owed": 16,
+    "Debt was paid": 132,
+    "Debt was result of identity theft": 382
+   }
+  },
+  "Communication tactics": {
+   "count": 117,
+   "sub_issues": {
+    "Called before 8am or after 9pm": 1,
+    "Frequent or repeated calls": 70,
+    "Used obscene, profane, or other abusive language": 14,
+    "You told them to stop contacting you, but they keep trying": 32
+   }
+  },
+  "False statements or representation": {
+   "count": 122,
+   "sub_issues": {
+    "Attempted to collect wrong amount": 96,
+    "Impersonated attorney, law enforcement, or government official": 15,
+    "Indicated you were committing crime by not paying debt": 2,
+    "Told you not to respond to a lawsuit they filed against you": 9
+   }
+  },
+  "Threatened to contact someone or share information improperly": {
+   "count": 29,
+   "sub_issues": {
+    "Contacted you after you asked them to stop": 8,
+    "Contacted your employer": 9,
+    "Talked to a third-party about your debt": 12
+   }
+  },
+  "Took or threatened to take negative or legal action": {
+   "count": 195,
+   "sub_issues": {
+    "Collected or attempted to collect exempt funds": 9,
+    "Seized or attempted to seize your property": 6,
+    "Sued you in a state where you do not live or did not sign for the debt": 9,
+    "Sued you without properly notifying you of lawsuit": 30,
+    "Threatened or suggested your credit would be damaged": 82,
+    "Threatened to arrest you or take you to jail if you do not pay": 13,
+    "Threatened to sue you for very old debt": 46
+   }
+  },
+  "Written notification about debt": {
+   "count": 307,
+   "sub_issues": {
+    "Didn't receive enough information to verify debt": 235,
+    "Didn't receive notice of right to dispute": 65,
+    "Notification didn't disclose it was an attempt to collect a debt": 7
+   }
+  }
+ },
+ "month": "2021-09",
+ "source": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/",
+ "submitted_via": {
+  "Phone": 35,
+  "Postal mail": 5,
+  "Referral": 23,
+  "Web": 1537
+ },
+ "subproducts": [
+  "Credit card debt",
+  "Payday loan debt"
+ ],
+ "timely": {
+  "No": 37,
+  "Yes": 1563
+ },
+ "total": 1600
+}
